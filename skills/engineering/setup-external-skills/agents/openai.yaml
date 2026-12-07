@@ -1,0 +1,5 @@
+interface:
+  display_name: "Setup External Skills"
+  short_description: "Configure external artifacts for the skills"
+policy:
+  allow_implicit_invocation: false

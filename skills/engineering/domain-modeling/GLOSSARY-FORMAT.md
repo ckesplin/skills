@@ -32,9 +32,11 @@ _Avoid_: Client, buyer, account
 
 ## Single vs multi-context repos
 
-**Single context (most repos):** One `GLOSSARY.md` at the repo root.
+If `domain.md` configures an external or custom glossary location, use those paths instead of the repo root.
 
-**Multiple contexts:** A `GLOSSARY-MAP.md` at the repo root lists the contexts, where they live, and how they relate to each other:
+**Single context (most repos):** One `GLOSSARY.md` at the glossary root.
+
+**Multiple contexts:** A `GLOSSARY-MAP.md` at the glossary root lists the contexts, where they live, and how they relate to each other:
 
 ```md
 # Glossary Map
