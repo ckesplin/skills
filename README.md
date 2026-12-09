@@ -46,7 +46,7 @@ Clone this repository once on your machine and run:
 ./scripts/link-skills.sh
 ```
 
-This symlinks every active skill into `~/.claude/skills` and `~/.agents/skills`, so a `git pull` keeps all harnesses current.
+This symlinks every active skill into `~/.claude/skills` and `~/.agents/skills` and generates OpenCode `/slash` command wrappers in `~/.config/opencode/commands`, so a `git pull` keeps all harnesses current (re-run after adding, removing, or renaming a skill).
 
 </details>
 
