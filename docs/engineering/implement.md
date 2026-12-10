@@ -36,7 +36,7 @@ A run has five steps, in order:
 2. Drive [tdd](./tdd.md) at the pre-agreed seams, one red-green slice at a time.
 3. Typecheck often, run single test files as it goes.
 4. Run the full test suite once, at the end.
-5. Run [code-review](./code-review.md), then commit to the current branch.
+5. Run [code-review](./code-review.md), then commit to the current branch, leading the commit message with any issue reference number inside square brackets with a number sign (e.g. `[#123] ...`).
 
 One run covers one ticket. The tickets [to-tickets](./to-tickets.md) produces are tracer-bullet vertical slices sized to fit a single fresh [context window](https://www.aihero.dev/ai-coding-dictionary/context-window), so the intended rhythm is: clear context, implement one ticket, commit, clear again. Each run needs only its ticket and the spec, so you can discard the previous ticket's context.
 

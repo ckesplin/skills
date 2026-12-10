@@ -12,6 +12,6 @@ Call the Skill tool with "tdd" where possible, at pre-agreed seams.
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.
 
-Once done, commit your work to the current branch.
+Once done, commit your work to the current branch. If there is an issue reference, lead the commit message with the issue number inside square brackets with a number sign, e.g. `[#123] ...`.
 
 Then call the Skill tool with "code-review" to review the work. Commit any fixes on top.
